@@ -1,16 +1,24 @@
-## Hi there 👋
+# 你好，我是慨然 👋
 
-<!--
-**jkr0311/jkr0311** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+南京大学计算机与金融双学位在读（2026 级）。
+一边学 C / C++ 和数据结构，一边学微积分和经济学原理，顺手把学到的东西做成能跑的小项目。
 
-Here are some ideas to get you started:
+## 正在做的
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **StardewLite** — C/C++ + Win32 控制台的农场经营小游戏，多文件工程：地图传送、耕地播种、商店买卖、钓鱼、任务板，体力与金币结算
+- **稀疏矩阵乘法** — 链表实现，只乘非零元，结果有序插入合并、抵消为零自动删结点
+- **每日信息看板** — 个人晨间看板：天气、课表、待办、每日一题，一页看完
+
+## 在学
+
+`C` `C++` `数据结构` `微积分` `经济学原理` `AI Agent 入门`
+
+## 一点习惯
+
+- 代码先跑通，再谈好看；边界情况（空输入、抵消为零、乱序输入）先想一遍
+- 概念听懂不算会，能自己写出例子、算出数字才算
+
+## 找到我
+
+- GitHub：[@jkr0311](https://github.com/jkr0311)
+- 学校：南京大学 · 鼓楼校区
